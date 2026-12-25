@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ganymede Synth — a synthesizer you learn by playing</title>
-<meta name="description" content="Ganymede Synth is a polyphonic synthesizer for iPhone, iPad, Mac, and Android phones and tablets, made for people who have never touched a synth. Pick a sound, turn a knob, hear it. Free, with four pianos to download and a worship pack.">
+<title>Ganymede Synth — for synth and worship keys enthusiasts</title>
+<meta name="description" content="Ganymede is a free synthesizer for synth and worship keys enthusiasts, on iPhone, iPad, Mac and Android: 45 sounds, pianos, a loop studio with drums, warm pads, a drone in any key and set lists.">
 <link rel="icon" href="favicon.png">
 <link rel="apple-touch-icon" href="icon.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Ganymede Synth">
-<meta property="og:description" content="A synthesizer you learn by playing. Free on iPhone, iPad and Mac, in beta on Android.">
+<meta property="og:description" content="For synth and worship keys enthusiasts. Free on iPhone, iPad and Mac, in beta on Android.">
 <meta property="og:url" content="https://chrisphua.github.io/apps/Ganymede/">
 <meta property="og:image" content="https://chrisphua.github.io/apps/Ganymede/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -127,6 +127,12 @@
   .beta .after { margin: 1.2rem 0 0; }
   .beta .btn.ghost { background: transparent; color: var(--gold); border: 1px solid var(--gold); }
 
+  .intro { font-size: 1.2rem; line-height: 1.55; margin: 0 0 3.5rem; max-width: 46rem; }
+  .price { margin: 3rem 0; }
+  .price .grid { margin: 0 0 1rem; }
+  .price p { color: var(--muted); margin: 0 0 0.6rem; }
+  .price p strong { color: var(--text); }
+
   .gallery { margin: 0 0 3rem; }
   .gallery h3 {
     font-size: 0.85rem; letter-spacing: 0.12em; text-transform: uppercase;
@@ -180,11 +186,11 @@
   <img src="icon.png" alt="The Ganymede app icon: a striped planet with a small moon">
   <div>
     <h1>GANYMEDE <span>Synth</span></h1>
-    <p class="tagline">A synthesizer you learn by playing.</p>
+    <p class="tagline">For synth and worship keys enthusiasts.</p>
     <p class="platforms">iPhone · iPad · Mac · Android phones and tablets</p>
     <div class="get">
       <a class="btn" href="https://apps.apple.com/app/id6826468510">Download on the App Store</a>
-      <div class="soon">Free on iPhone, iPad and Mac · Android in beta, <a href="#beta">join below</a></div>
+      <div class="soon">Free to play · Android in beta, <a href="#beta">join below</a></div>
     </div>
   </div>
 </header>
@@ -193,16 +199,119 @@
   <i style="background:var(--red)"></i><i style="background:var(--orange)"></i><i style="background:var(--gold)"></i><i style="background:var(--cream)"></i><i style="background:var(--blue)"></i>
 </div>
 
+<p class="intro">Pick a sound, turn a knob, and build a song loop by loop. Then take it to
+Sunday, with warm pads, a drone in any key, and set lists for the whole service.</p>
+<!-- UNTIL 1.4 IS RELEASED: remove this note, the "coming in 1.4" labels, and restore the draft in MySynth store/website. -->
+<p class="intro"><strong>Version 1.4 is on its way.</strong> The Studio, Drums, Performance and slider
+mapping on this page arrive with it. Android testers have it now; the App Store has 1.3.5 today.</p>
+
+<section class="gallery" aria-label="Screenshots">
+  <h2>What you get</h2>
+  <h3>iPad and Android tablets</h3>
+  <div class="strip">
+    <a href="shots/tablet-1_easy.jpg"><img src="shots/tablet-1_easy.jpg" alt="Easy view: pick a sound and turn eight plain-named knobs" loading="lazy"></a>
+    <a href="shots/tablet-2_studio.jpg"><img src="shots/tablet-2_studio.jpg" alt="The Studio: four tracks of a loop, each with its own sound" loading="lazy"></a>
+    <a href="shots/tablet-3_worship.jpg"><img src="shots/tablet-3_worship.jpg" alt="The worship pack: pads, swells, a drone and a shimmer reverb" loading="lazy"></a>
+    <a href="shots/tablet-4_drums.jpg"><img src="shots/tablet-4_drums.jpg" alt="Drums: sixteen pads and a choice of kits" loading="lazy"></a>
+    <a href="shots/tablet-5_perform.jpg"><img src="shots/tablet-5_perform.jpg" alt="Performance: tracks played live, split and layered across the keyboard" loading="lazy"></a>
+    <a href="shots/tablet-6_panel.jpg"><img src="shots/tablet-6_panel.jpg" alt="The full panel: oscillators, filter, envelopes, LFO and effects" loading="lazy"></a>
+    <a href="shots/tablet-7_seq.jpg"><img src="shots/tablet-7_seq.jpg" alt="The arpeggio and the 16-step sequencer" loading="lazy"></a>
+    <a href="shots/tablet-8_light.jpg"><img src="shots/tablet-8_light.jpg" alt="A light theme" loading="lazy"></a>
+  </div>
+  <h3>iPhone</h3>
+  <div class="strip phone">
+    <a href="shots/iphone-1_easy.jpg"><img src="shots/iphone-1_easy.jpg" alt="Easy view: pick a sound and turn eight plain-named knobs" loading="lazy"></a>
+    <a href="shots/iphone-2_studio.jpg"><img src="shots/iphone-2_studio.jpg" alt="The Studio: four tracks of a loop, each with its own sound" loading="lazy"></a>
+    <a href="shots/iphone-3_worship.jpg"><img src="shots/iphone-3_worship.jpg" alt="The worship pack: pads, swells, a drone and a shimmer reverb" loading="lazy"></a>
+    <a href="shots/iphone-4_drums.jpg"><img src="shots/iphone-4_drums.jpg" alt="Drums: sixteen pads and a choice of kits" loading="lazy"></a>
+    <a href="shots/iphone-6_panel.jpg"><img src="shots/iphone-6_panel.jpg" alt="The full panel: oscillators, filter, envelopes, LFO and effects" loading="lazy"></a>
+    <a href="shots/iphone-8_light.jpg"><img src="shots/iphone-8_light.jpg" alt="A light theme" loading="lazy"></a>
+  </div>
+  <h3>Android phones</h3>
+  <div class="strip phone">
+    <a href="shots/android-1_easy.jpg"><img src="shots/android-1_easy.jpg" alt="Easy view: pick a sound and turn eight plain-named knobs" loading="lazy"></a>
+    <a href="shots/android-2_studio.jpg"><img src="shots/android-2_studio.jpg" alt="The Studio: four tracks of a loop, each with its own sound" loading="lazy"></a>
+    <a href="shots/android-3_worship.jpg"><img src="shots/android-3_worship.jpg" alt="The worship pack: pads, swells, a drone and a shimmer reverb" loading="lazy"></a>
+    <a href="shots/android-4_drums.jpg"><img src="shots/android-4_drums.jpg" alt="Drums: sixteen pads and a choice of kits" loading="lazy"></a>
+    <a href="shots/android-6_panel.jpg"><img src="shots/android-6_panel.jpg" alt="The full panel: oscillators, filter, envelopes, LFO and effects" loading="lazy"></a>
+    <a href="shots/android-8_light.jpg"><img src="shots/android-8_light.jpg" alt="A light theme" loading="lazy"></a>
+  </div>
+</section>
+
+<main class="grid">
+  <section class="card">
+    <h2 style="border-color:var(--red)">Start in seconds</h2>
+    <ul>
+      <li><strong>45 ready-made sounds:</strong> pads, pianos, organs, strings, brass, leads and basses.</li>
+      <li><strong>Pianos, free to download:</strong> a grand, a studio grand and a harpsichord, recorded from real instruments.</li>
+      <li><strong>Eight big knobs with plain names:</strong> Brightness, Bite, Sweep, Fade in, Fade out, Thickness, Space, Echo.</li>
+      <li><strong>Surprise me</strong> rolls a brand-new sound that always stays playable.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2 style="border-color:var(--gold)">Studio and Drums, coming in 1.4</h2>
+    <ul>
+      <li><strong>Record loops</strong> one track at a time, each with its own sound, then edit any note.</li>
+      <li><strong>Sixteen drum pads and eight kits,</strong> free to download. Your beat becomes a track.</li>
+      <li><strong>Performance:</strong> play your tracks live as layers, or split them across the keyboard.</li>
+      <li><strong>Export</strong> your loop as an audio file.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2 style="border-color:var(--orange)">For worship</h2>
+    <ul>
+      <li><strong>Fifteen worship sounds:</strong> warm and airy pads, slow swells, soft strings, bells, keys, and ready-made layers and splits.</li>
+      <li><strong>Drone Pad:</strong> a held pad in any key under everything you play. Any sound can be the pad.</li>
+      <li><strong>Set lists:</strong> the songs for a service in order, each with its sound, key and pad.</li>
+      <li><strong>Shimmer reverb:</strong> the glowing halo an octave above, behind worship pads.</li>
+      <li><strong>Big Back and Next buttons</strong> step through sounds or songs without aiming.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2 style="border-color:var(--blue)">Play it your way</h2>
+    <ul>
+      <li><strong>Any class-compliant USB MIDI keyboard,</strong> with built-in support for the Akai MPK mini IV.</li>
+      <li><strong>Map your own controller:</strong> its knobs, sliders, pads and buttons.</li>
+      <li><strong>The full panel:</strong> two oscillators, a resonant filter, two envelopes, an LFO, chorus, delay and reverb.</li>
+      <li><strong>Arpeggio and a 16-step sequencer,</strong> with swing and tap tempo.</li>
+      <li><strong>On iPhone, iPad and Mac, keeps playing in the background.</strong></li>
+    </ul>
+  </section>
+</main>
+
+<section class="price" id="price">
+  <h2>From 1.4: free, with one purchase for more</h2>
+  <div class="grid">
+  <section class="card">
+    <h2 style="border-color:var(--cream)">Free</h2>
+    <ul>
+      <li>Every sound, the pianos and the drum kits</li>
+      <li>Saving your own sounds, set lists and MIDI out</li>
+      <li>The Studio, with one project and four tracks</li>
+      <li>A small banner ad on phones and tablets; none on the Mac</li>
+    </ul>
+  </section>
+  <section class="card">
+    <h2 style="border-color:var(--gold)">One purchase, once</h2>
+    <ul>
+      <li>As many Studio projects as you like</li>
+      <li>Up to eight tracks</li>
+      <li>Performance and Export</li>
+      <li>No more ads</li>
+    </ul>
+  </section>
+  </div>
+  <p>Already bought Remove Ads? You will have everything.</p>
+  <p>Buy it once for your iPhone, iPad and Mac. Android is a separate purchase.</p>
+</section>
+
 <section class="beta" id="beta">
   <h2>Help bring Ganymede to Android</h2>
   <p><strong>Ganymede needs a few more Android testers before it can launch on Google
-  Play.</strong> It is free to play, with a small banner ad; an optional one-time purchase
-  removes the ad and adds more to the new Studio. Already out on the
-  <a href="https://apps.apple.com/app/id6826468510">App Store</a> for iPhone, iPad and Mac.</p>
-  <!-- VIDEO: drop shots/demo.mp4 here and uncomment.
-  <video src="shots/demo.mp4" controls playsinline preload="metadata"
-    style="width:100%;border-radius:12px;margin:0 0 1rem"></video> -->
-  <p class="time">Takes about a minute, on any Android phone or tablet:</p>
+  Play.</strong> Joining is free and takes about a minute, on any Android phone or tablet.</p>
   <ol>
     <li><strong>Join the tester group</strong> with the Google account on your phone
       (tap <em>Join group</em>; members cannot see each other).</li>
@@ -218,87 +327,12 @@
   or lovely? <a href="https://github.com/chrisphua/chrisphua.github.io/issues/new?title=Ganymede%20beta%3A%20">Tell us here</a>.</p>
 </section>
 
-<section class="gallery" aria-label="Screenshots">
-  <h2>What you get</h2>
-  <h3>iPad and Android tablets</h3>
-  <div class="strip">
-    <a href="shots/tablet-1_easy.jpg"><img src="shots/tablet-1_easy.jpg" alt="Easy view: pick a sound, turn eight plain-named knobs, with the levels, the Drone Pad and an oscilloscope at hand" loading="lazy"></a>
-    <a href="shots/tablet-2_worship.jpg"><img src="shots/tablet-2_worship.jpg" alt="The worship pack: pads, swells, a drone and a shimmer reverb" loading="lazy"></a>
-    <a href="shots/tablet-3_split.jpg"><img src="shots/tablet-3_split.jpg" alt="Two sounds at once: layered, or split across the keyboard" loading="lazy"></a>
-    <a href="shots/tablet-4_panel.jpg"><img src="shots/tablet-4_panel.jpg" alt="The full panel: oscillators, filter, envelopes, LFO, effects, key modes and an oscilloscope" loading="lazy"></a>
-    <a href="shots/tablet-5_seq.jpg"><img src="shots/tablet-5_seq.jpg" alt="The arpeggio and the 16-step sequencer" loading="lazy"></a>
-    <a href="shots/tablet-6_light.jpg"><img src="shots/tablet-6_light.jpg" alt="A light theme, played from a USB MIDI keyboard" loading="lazy"></a>
-  </div>
-  <h3>iPhone</h3>
-  <div class="strip phone">
-    <a href="shots/iphone-1_easy.jpg"><img src="shots/iphone-1_easy.jpg" alt="Easy view: pick a sound, turn eight plain-named knobs, with the volume at hand" loading="lazy"></a>
-    <a href="shots/iphone-2_worship.jpg"><img src="shots/iphone-2_worship.jpg" alt="The worship pack: pads, swells, a drone and a shimmer reverb" loading="lazy"></a>
-    <a href="shots/iphone-3_split.jpg"><img src="shots/iphone-3_split.jpg" alt="Two sounds at once: layered, or split across the keyboard" loading="lazy"></a>
-    <a href="shots/iphone-4_panel.jpg"><img src="shots/iphone-4_panel.jpg" alt="The full panel: oscillators, filter, envelopes, LFO, effects and key modes" loading="lazy"></a>
-    <a href="shots/iphone-6_light.jpg"><img src="shots/iphone-6_light.jpg" alt="A light theme, played from a USB MIDI keyboard" loading="lazy"></a>
-  </div>
-  <h3>Android phones</h3>
-  <div class="strip phone">
-    <a href="shots/android-1_easy.jpg"><img src="shots/android-1_easy.jpg" alt="Easy view: pick a sound, turn eight plain-named knobs, with the volume at hand" loading="lazy"></a>
-    <a href="shots/android-2_worship.jpg"><img src="shots/android-2_worship.jpg" alt="The worship pack: pads, swells, a drone and a shimmer reverb" loading="lazy"></a>
-    <a href="shots/android-3_split.jpg"><img src="shots/android-3_split.jpg" alt="Two sounds at once: layered, or split across the keyboard" loading="lazy"></a>
-    <a href="shots/android-4_panel.jpg"><img src="shots/android-4_panel.jpg" alt="The full panel: oscillators, filter, envelopes, LFO, effects and key modes" loading="lazy"></a>
-    <a href="shots/android-6_light.jpg"><img src="shots/android-6_light.jpg" alt="A light theme, played from a USB MIDI keyboard" loading="lazy"></a>
-  </div>
-</section>
-
-<main class="grid">
-  <section class="card">
-    <h2 style="border-color:var(--orange)">Start in seconds</h2>
-    <ul>
-      <li><strong>Over thirty ready-made sounds</strong> — brass, strings, pads, leads, basses, keys and bells, all in one list you arrange yourself.</li>
-      <li><strong>Eight big knobs with plain names:</strong> Brightness, Bite, Sweep, Fade in, Fade out, Thickness, Space, Echo.</li>
-      <li><strong>See what you hear</strong> — an oscilloscope shows the wave you're playing, or its level over time, and a column of lights shows each part's level.</li>
-      <li><strong>Surprise me</strong> rolls a brand-new sound that always stays playable.</li>
-    </ul>
-  </section>
-
-  <section class="card">
-    <h2 style="border-color:var(--red)">Pianos and worship</h2>
-    <ul>
-      <li><strong>Four pianos, free to download</strong> — a grand, a studio grand, an upright, and Stage grand, voiced to cut through a band.</li>
-      <li><strong>A worship pack</strong> — fifteen sounds: warm and airy pads, slow swells, a steady ambient drone to hold under a set, soft strings, bells and keys.</li>
-      <li><strong>Shimmer reverb</strong> — the glowing halo an octave above, behind worship pads.</li>
-      <li><strong>Drone Pad</strong> — a held pad in any key under everything you play. Any sound can be the pad, two octaves up or down.</li>
-      <li><strong>Set lists</strong> — the songs for a service in order, each with its sound, key and pad.</li>
-    </ul>
-  </section>
-
-  <section class="card">
-    <h2 style="border-color:var(--gold)">Go deeper</h2>
-    <ul>
-      <li><strong>The full panel:</strong> two oscillators with sync and cross-mod, a resonant filter, two envelopes, an LFO and an oscilloscope.</li>
-      <li><strong>Glide and Poly 2</strong>, from the Jupiter-8: notes slide into each other in Solo and Unison, and a repeated note rings on under the new one.</li>
-      <li><strong>Two sounds at once</strong> — layered on every key, or split across the keyboard.</li>
-      <li><strong>Arpeggio and a 16-step sequencer</strong>, with swing and tap tempo.</li>
-      <li><strong>Chorus, delay and reverb.</strong></li>
-    </ul>
-  </section>
-
-  <section class="card">
-    <h2 style="border-color:var(--blue)">Play it your way</h2>
-    <ul>
-      <li><strong>Any USB MIDI keyboard</strong> — with built-in support for the Akai MPK mini IV.</li>
-      <li><strong>Sustain</strong> — a button that holds every note like a piano pedal, or hold Space on a computer keyboard.</li>
-      <li><strong>Big chords stay clean</strong> — a built-in limiter keeps loud chords and long reverb tails from crackling.</li>
-      <li><strong>On iPhone, iPad and Mac, keeps playing in the background.</strong></li>
-      <li><strong>Everything free:</strong> <strong>save</strong> your own sounds, <strong>record</strong> what you play to a 24-bit WAV, and send <strong>MIDI out</strong> to other synths or your DAW.</li>
-      <li><strong>One small banner</strong> on iPhone, iPad and Android; one purchase, <strong>Remove Ads</strong>, takes it away for good. The Mac has no ads, and an optional tip if you'd like to support Ganymede.</li>
-    </ul>
-  </section>
-</main>
-
 <section class="private">
   <h2>Privacy</h2>
   <p>No account. On iPhone, iPad and Android the banner comes from Google AdMob, which asks for
   your consent where the law requires it and uses an advertising identifier only if you allow
-  it; Remove Ads turns it off. Apart from that ad, Ganymede collects nothing, and the Mac app
-  collects nothing at all. Pianos download from GitHub the first time you play them.
+  it; the purchase turns it off. Apart from that ad, Ganymede collects nothing, and the Mac app
+  collects nothing at all. Pianos and drum kits download from GitHub when you first want them.
   <a href="privacy.html">Read the privacy policy</a>.</p>
 </section>
 
