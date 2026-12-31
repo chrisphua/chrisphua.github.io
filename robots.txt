@@ -1,0 +1,5 @@
+# The pages say "noindex" themselves, and a search engine has to be able to read a page to
+# see that: do not block them here. Pictures cannot say it, so they are blocked.
+User-agent: *
+Disallow: /*.jpg$
+Disallow: /*.png$
